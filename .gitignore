@@ -8,3 +8,6 @@ __pycache__/
 # Virtual environment
 venv/
 .venv/backend/test_email.py
+
+# Local Netlify folder
+.netlify

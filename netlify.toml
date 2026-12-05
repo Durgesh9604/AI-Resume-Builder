@@ -1,0 +1,5 @@
+# The site is a plain static HTML/CSS/JS frontend in the Frontend/ folder.
+# There is no package.json or bundler, so no build command is needed:
+# Netlify publishes the folder as-is.
+[build]
+  publish = "Frontend"
