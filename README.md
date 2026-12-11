@@ -108,7 +108,7 @@ Explore the application's interface and major features below.
 
 ### 7. AI Improvement Suggestions
 
-![AI Improvement Suggestions](docs/images/ai-suggestions.png)
+![AI Improvement Suggestions](docs/images/ai-suggestions-and-resume-download.png)
 
 ### 8. Resume Preview
 
