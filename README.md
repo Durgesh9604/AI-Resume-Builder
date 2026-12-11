@@ -116,7 +116,7 @@ Get AI-powered recommendations to improve your resume's content, structure, read
 - Download your generated resume in **PDF** format.
 - Download your resume in **Microsoft Word (.docx)** format for further editing.
 
-![AI Suggestions and Download Options](docs/images/ai-suggestions-and-download-options.png)
+![AI Suggestions and Download Options](docs/images/ai-suggestions-and-resume-download.png)
 
 ### 8. Resume Preview
 
