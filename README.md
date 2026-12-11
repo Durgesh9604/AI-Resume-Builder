@@ -1,124 +1,147 @@
 # 🚀 ReadyBuild Resume – AI-Powered Resume Builder
 
 <p align="center">
-  <strong>Build Smarter. Optimize Better. Get Career Ready.</strong>
+  <strong>Build Professional. Stand Out. Get Hired.</strong>
 </p>
 
 <p align="center">
-  An AI-powered resume builder designed to help job seekers create professional, ATS-friendly resumes with intelligent suggestions, resume analysis, and career assistance.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Flask-Backend-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
-  <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/AI-Gemini-8E75B2?style=for-the-badge" alt="AI">
+  An AI-powered resume builder designed to help users create professional, ATS-friendly resumes with intelligent suggestions, resume analysis, and multiple downloadable formats.
 </p>
 
 ---
 
 ## 📌 About The Project
 
-Creating a professional resume that stands out to recruiters and passes Applicant Tracking Systems (ATS) can be challenging.
+**ReadyBuild Resume** is an AI-powered web application that helps users create, customize, analyze, and improve their resumes.
 
-ReadyBuild Resume aims to simplify this process through an intuitive interface and AI-powered assistance.
+The platform combines traditional resume-building functionality with AI-powered assistance to make resume creation easier and more effective.
 
-It allows users to build resumes using professionally designed templates, improve their content with AI, analyze their resumes, and receive personalized career guidance.
+Users can choose from professionally designed templates, enter their personal and professional information, generate resumes, analyze their ATS compatibility, receive AI-generated improvement suggestions, and download their resumes in PDF or Word format.
 
-The project combines full-stack web development, database management, authentication, API integration, and generative AI into one practical application.
+The application also provides secure user authentication, email OTP verification, password recovery, resume management, and an AI Career Assistant chatbot.
+
+---
 
 ## ✨ Key Features
 
-### 📝 Professional Resume Builder
-- Create resumes with a structured, guided form.
-- Add personal information, education, skills, projects, and professional experience.
+### 📝 1. Professional Resume Builder
+- Create professional resumes using a guided form.
+- Add personal information, education, skills, projects, and experience.
+- Generate customized resumes.
 - Edit previously created resumes.
 - Preview resumes before downloading.
 
-### 🎨 Multiple Resume Templates
+### 🎨 2. Multiple Resume Templates
 - Modern Template
 - Classic Template
 - Minimal Template
-- Clean and professional layouts designed for readability.
+- Visual template previews.
+- Choose a template according to your professional requirements.
 
-### 🤖 AI-Powered Content Improvement
-- Improve resume descriptions and professional summaries.
-- Generate better-written content.
-- Get suggestions to strengthen resume sections.
-- Enhance professional presentation.
-
-### 📊 ATS Resume Analysis
-- Analyze resumes using an ATS-style scoring system.
+### 🤖 3. AI-Powered Resume Analysis
+- Analyze generated resumes using AI.
+- Get an overall ATS compatibility score.
 - Evaluate keyword matching, structure, and readability.
-- Receive an overall resume score.
-- Get actionable AI-powered improvement suggestions.
+- Receive personalized feedback on resume quality.
 
-### 💬 AI Career Assistant
+### 💡 4. AI Suggestions & Download Options
+- Get AI-generated suggestions to improve resume content.
+- Identify areas that need improvement.
+- Receive recommendations for improving project descriptions, skills, and professional presentation.
+- Download generated resumes in **PDF format**.
+- Download resumes in **Microsoft Word (.docx) format** for further editing.
+- Preview the resume before downloading.
+
+### 💬 5. AI Career Assistant
 - Interactive AI-powered chatbot.
-- Get resume-building guidance.
-- Ask career-related questions.
-- Receive suggestions for skills and interview preparation.
-- Get guidance tailored to your target job role.
+- Get career-related guidance.
+- Ask questions about resume improvement.
+- Receive suggestions about technical skills and career preparation.
+- Get guidance for job roles and interview preparation.
 
-### 🔐 User Authentication
+### 🔐 6. User Authentication
 - User registration and login.
 - Email OTP verification during registration.
-- Password recovery functionality.
+- Secure password handling.
+- Forgot password functionality.
+- Password reset using email verification.
 - Session-based authentication.
 
-### 📄 Resume Export & Preview
-- Download resumes in PDF format.
-- Export resumes as editable Word (.docx) documents.
-- Preview generated resumes before downloading.
+### 📂 7. Resume Management
+- Save generated resumes.
+- View previously created resumes.
+- Edit existing resumes.
+- Create multiple resumes.
+- Manage your resume collection.
 
-### 💾 My Resumes
-- Access previously saved resumes.
-- Load and edit existing resumes.
-- Manage your resume information.
+### 📱 8. Additional Features
+- Responsive user interface.
+- Dark-themed modern design.
+- Contact section.
+- Interactive navigation.
+- Customizable resume content.
 
 ---
 
 ## 🖥️ Application Screenshots
 
-Explore the application's interface and major features below.
+### 🏠 Home Page
 
-### 1. Homepage
+The landing page introduces ReadyBuild Resume and highlights its major features.
 
-![ReadyBuild Resume Homepage](docs/images/home.png)
+![Home Page](docs/images/home.png)
 
-### 2. User Login
+### 🔑 Login Page
+
+Secure login interface for registered users.
 
 ![Login Page](docs/images/login.png)
 
-### 3. User Registration
+### 📝 Registration Page
+
+Create an account and verify your email using OTP authentication.
 
 ![Registration Page](docs/images/register.png)
 
-### 4. Resume Templates
+### 🎨 Resume Templates
+
+Choose from three professionally designed resume templates.
 
 ![Resume Templates](docs/images/template.png)
 
-### 5. Resume Builder
+### 📄 Resume Builder
+
+Enter personal information, professional details, education, skills, and other resume information.
 
 ![Resume Builder](docs/images/resume-builder.png)
 
-### 6. ATS Resume Analysis
+### 📊 AI Resume Analysis
 
-![ATS Resume Analysis](docs/images/ats-analysis.png)
+Analyze your resume and receive an ATS compatibility score with detailed feedback.
 
-### 7. AI Improvement Suggestions
+![ATS Analysis](docs/images/ats-analysis.png)
 
-![AI Improvement Suggestions And Download Options](docs/images/ai-suggestions-and-resume-download.png)
+### 💡 AI Suggestions & Download Options
 
-### 8. Resume Preview
+Receive AI-generated improvement suggestions and download your resume in PDF or Word format.
+
+![AI Suggestions and Download Options](docs/images/ai-suggestions-and-download-options.png)
+
+### 👁️ Resume Preview
+
+Preview your generated resume before downloading it.
 
 ![Resume Preview](docs/images/resume-preview.png)
 
-### 9. AI Career Assistant
+### 💬 AI Career Assistant
 
-![AI Career Assistant](docs/images/chatbot.png)
+Interact with the AI-powered chatbot for career guidance and resume-related assistance.
 
-### 10. Contact Section
+![AI Chatbot](docs/images/chatbot.png)
+
+### 📩 Contact Section
+
+Contact section for user communication and queries.
 
 ![Contact Section](docs/images/contact.png)
 
@@ -126,37 +149,40 @@ Explore the application's interface and major features below.
 
 ## 🛠️ Technology Stack
 
-| Category | Technologies |
+| Technology | Purpose |
 |---|---|
-| Frontend | HTML5, CSS3, JavaScript |
-| Backend | Python, Flask |
-| Database | MySQL |
-| AI Integration | Google Gemini API |
-| Email & OTP | Resend API |
-| Authentication | Flask Sessions, Email OTP |
-| PDF Export | jsPDF |
-| Word Export | DOCX |
-| Deployment | Render |
-| Database Hosting | Railway |
-| Version Control | Git & GitHub |
+| Python | Backend programming |
+| Flask | Web framework and REST APIs |
+| MySQL | Database management |
+| HTML5 | Frontend structure |
+| CSS3 | Styling and responsive design |
+| JavaScript | Frontend functionality |
+| Google Gemini API | AI-powered features |
+| Resend API | Email OTP delivery |
+| jsPDF | PDF resume generation |
+| python-docx | Word document generation |
+| Git & GitHub | Version control and collaboration |
 
 ---
 
 ## 🏗️ Project Architecture
 
-ReadyBuild Resume follows a modular Flask backend architecture using separate route modules for different application functionalities.
+The application follows a modular Flask architecture using separate route modules and utility files.
 
 ```text
 AI-Resume-Builder/
 │
 ├── backend/
+│   │
 │   ├── routes/
-│   │   ├── test_route.py
-│   │   ├── resume_routes.py
+│   │   ├── __init__.py
+│   │   ├── ai_routes.py
 │   │   ├── auth_routes.py
-│   │   └── ai_routes.py
+│   │   ├── resume_routes.py
+│   │   └── test_route.py
 │   │
 │   ├── utils/
+│   │   ├── __init__.py
 │   │   └── email_utils.py
 │   │
 │   ├── app.py
@@ -166,15 +192,30 @@ AI-Resume-Builder/
 │   └── .env
 │
 ├── Frontend/
+│   │
 │   ├── assets/
+│   │   └── favicon.png
+│   │
 │   ├── css/
 │   │   └── style.css
+│   │
 │   ├── js/
 │   │   └── script.js
+│   │
 │   └── index.html
 │
 ├── docs/
 │   └── images/
+│       ├── home.png
+│       ├── login.png
+│       ├── register.png
+│       ├── template.png
+│       ├── resume-builder.png
+│       ├── ats-analysis.png
+│       ├── ai-suggestions-and-download-options.png
+│       ├── resume-preview.png
+│       ├── chatbot.png
+│       └── contact.png
 │
 ├── .gitignore
 ├── LICENSE
@@ -185,7 +226,7 @@ AI-Resume-Builder/
 
 ## ⚙️ Installation & Setup
 
-Follow these steps to run the project locally.
+Follow these steps to run ReadyBuild Resume locally.
 
 ### 1. Clone the Repository
 
@@ -215,7 +256,7 @@ python -m venv venv
 venv\Scripts\activate
 ```
 
-**Linux / macOS:**
+**macOS / Linux:**
 
 ```bash
 source venv/bin/activate
@@ -231,25 +272,27 @@ pip install -r requirements.txt
 
 Create a `.env` file inside the `backend` directory.
 
-Add your required configuration values:
+Configure the required environment variables for:
 
-```env
-SECRET_KEY=your_secret_key
-GEMINI_API_KEY=your_gemini_api_key
-RESEND_API_KEY=your_resend_api_key
-```
+- Flask secret key
+- MySQL database credentials
+- Google Gemini API key
+- Resend API key and email configuration
 
-Also configure your MySQL database credentials using the variable names expected by `database.py` and `config.py`.
+Use the variable names expected by the application's configuration and database modules.
 
-**Important:**
-- Never upload your actual API keys or database passwords to GitHub.
-- Keep `.env` inside `.gitignore`.
-- Obtain your own API credentials before running the application.
-- Configure your own Resend account and verified sending domain for email OTP delivery.
+**Important:** Never upload your `.env` file or expose API keys, database passwords, or other sensitive credentials publicly.
 
-### 7. Run the Application
+### 7. Configure the Database
 
-Make sure you are inside the `backend` directory.
+- Install and configure MySQL.
+- Create the required database.
+- Configure the database connection credentials.
+- Ensure the required application tables are available.
+
+### 8. Run the Application
+
+From the `backend` directory, execute:
 
 ```bash
 python app.py
@@ -263,29 +306,50 @@ http://127.0.0.1:5000/
 
 ---
 
-## 🔑 External Services & APIs
+## 🔒 Security & Privacy
 
-The application integrates external services to provide its functionality.
+- Environment variables are used to manage sensitive configuration.
+- Passwords are securely handled by the authentication system.
+- Session cookies use HTTP-only and SameSite settings.
+- Email verification helps validate user registration.
+- Database connections are closed after operations.
+- API credentials are not included in the public repository.
 
-| Service | Purpose |
-|---|---|
-| Google Gemini API | AI resume improvement, analysis, and chatbot assistance |
-| Resend API | Email delivery and OTP verification |
-| MySQL | Persistent application data storage |
-| Render | Backend application hosting |
-| Railway | Cloud database hosting |
+---
 
-API keys and credentials must be configured independently by anyone setting up their own instance.
+## 🎯 Project Objectives
+
+The main objectives behind ReadyBuild Resume are:
+
+1. Simplify the resume creation process.
+2. Help users create professional and ATS-friendly resumes.
+3. Use AI to provide meaningful resume improvement suggestions.
+4. Make resume analysis accessible through an easy-to-use interface.
+5. Provide downloadable resumes in commonly used formats.
+6. Offer career-related assistance through an AI chatbot.
+
+---
+
+## 🚀 Future Enhancements
+
+Some possible improvements for future versions include:
+
+- Job description-based resume optimization.
+- Advanced ATS keyword matching.
+- More professional resume templates.
+- Additional AI-powered career recommendations.
+- Enhanced resume analytics.
+- More customization options for resume layouts.
 
 ---
 
 ## 👨‍💻 Contributors
 
-This project was developed collaboratively by:
+This project was collaboratively developed by:
 
 ### Durgesh Singh
 
-**Project Developer**
+**Full Stack Developer | AI Enthusiast**
 
 - GitHub: [Durgesh9604](https://github.com/Durgesh9604)
 - LinkedIn: [Durgesh Singh](https://www.linkedin.com/in/durgeshsingh9604/)
@@ -299,42 +363,34 @@ This project was developed collaboratively by:
 
 ---
 
-## 🎯 Project Objectives
+## 🤝 Contributing
 
-- Simplify the resume creation process.
-- Make professional resume templates accessible.
-- Use generative AI to improve resume content.
-- Help users understand ATS-style resume evaluation.
-- Provide an integrated career assistance experience.
-- Apply practical full-stack development concepts to solve a real-world problem.
+Contributions, suggestions, and improvements are welcome!
 
----
+If you would like to contribute:
 
-## 🔮 Future Improvements
-
-Potential enhancements for future versions include:
-
-- Advanced job-description matching.
-- More resume templates and customization options.
-- Improved resume analytics.
-- Additional AI-powered career tools.
-- Enhanced mobile responsiveness.
-- More personalized job preparation assistance.
+1. Fork this repository.
+2. Create a new feature branch.
+3. Make your changes.
+4. Commit your changes.
+5. Submit a pull request.
 
 ---
 
 ## 📜 License
 
-This project is licensed under the MIT License.
+This project is licensed under the **MIT License**.
 
 See the [LICENSE](LICENSE) file for more information.
 
 ---
 
-<p align="center">
+<p align="center">git add README.md docs/
+git commit -m "Update professional README with screenshots and documentation"
+git push origin main
   <strong>ReadyBuild Resume</strong>
   <br>
-  Build a better resume. Build a better future.
+  Build Professional. Stand Out. Get Hired. 🚀
   <br><br>
-  ⭐ If you find this project interesting, consider giving it a star on GitHub!
+  Made with ❤️ by Durgesh Singh and Athrav Singh
 </p>
