@@ -9,25 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://ai-resume-builder-vcxk.onrender.com/">
-    <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Website-7C5CFC?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo">
-  </a>
   <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Flask-Backend-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
   <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/AI-Gemini-8E75B2?style=for-the-badge" alt="AI">
 </p>
-
----
-
-## 🌐 Live Application
-
-**ReadyBuild Resume** is deployed and accessible online.
-
-🔗 **Live Website:** https://ai-resume-builder-vcxk.onrender.com/
-
-Users can register, create resumes, analyze their content, receive AI-powered suggestions, and download their resumes in PDF or Word format.
-
-> Note: The application is hosted on Render's free tier, so the first request after inactivity may take some time to load.
 
 ---
 
@@ -78,7 +64,7 @@ The project combines full-stack web development, database management, authentica
 - User registration and login.
 - Email OTP verification during registration.
 - Password recovery functionality.
-- Secure session-based authentication.
+- Session-based authentication.
 
 ### 📄 Resume Export & Preview
 - Download resumes in PDF format.
@@ -98,63 +84,43 @@ Explore the application's interface and major features below.
 
 ### 1. Homepage
 
-The landing page introduces ReadyBuild Resume and its major features.
-
-![Homepage](docs/images/home.png)
+![ReadyBuild Resume Homepage](docs/images/home.png)
 
 ### 2. User Login
 
-Secure login interface for registered users.
-
-![Login](docs/images/login.png)
+![Login Page](docs/images/login.png)
 
 ### 3. User Registration
 
-Create an account and verify your email through OTP authentication.
-
-![Registration](docs/images/register.png)
+![Registration Page](docs/images/register.png)
 
 ### 4. Resume Templates
 
-Choose from three professionally designed resume templates.
-
-![Templates](docs/images/template.png)
+![Resume Templates](docs/images/template.png)
 
 ### 5. Resume Builder
-
-Enter personal details, education, skills, projects, and other professional information.
 
 ![Resume Builder](docs/images/resume-builder.png)
 
 ### 6. ATS Resume Analysis
 
-Analyze your resume and evaluate its ATS-style score, keyword matching, structure, and readability.
-
-![ATS Analysis](docs/images/ats-analysis.png)
+![ATS Resume Analysis](docs/images/ats-analysis.png)
 
 ### 7. AI Improvement Suggestions
 
-Get intelligent recommendations to improve your resume content and presentation.
-
-![AI Suggestions](docs/images/ai-suggestions.png)
+![AI Improvement Suggestions](docs/images/ai-suggestions.png)
 
 ### 8. Resume Preview
-
-Review your generated resume before exporting it.
 
 ![Resume Preview](docs/images/resume-preview.png)
 
 ### 9. AI Career Assistant
 
-Interact with the AI chatbot for resume and career-related guidance.
-
 ![AI Career Assistant](docs/images/chatbot.png)
 
 ### 10. Contact Section
 
-Find the contact information and communication section.
-
-![Contact](docs/images/contact.png)
+![Contact Section](docs/images/contact.png)
 
 ---
 
@@ -279,6 +245,7 @@ Also configure your MySQL database credentials using the variable names expected
 - Never upload your actual API keys or database passwords to GitHub.
 - Keep `.env` inside `.gitignore`.
 - Obtain your own API credentials before running the application.
+- Configure your own Resend account and verified sending domain for email OTP delivery.
 
 ### 7. Run the Application
 
@@ -312,20 +279,6 @@ API keys and credentials must be configured independently by anyone setting up t
 
 ---
 
-## 🚀 Deployment
-
-The application is deployed using:
-
-- **Render:** Hosting the Flask web application.
-- **Railway:** Hosting the MySQL database.
-- **Resend:** Handling transactional email delivery.
-
-Live application:
-
-https://ai-resume-builder-vcxk.onrender.com/
-
----
-
 ## 👨‍💻 Contributors
 
 This project was developed collaboratively by:
@@ -341,13 +294,12 @@ This project was developed collaboratively by:
 
 **Project Contributor**
 
+- GitHub: [Athravsingh66](https://github.com/Athravsingh66)
 - LinkedIn: [Athrav Singh](https://www.linkedin.com/in/athrav-singh/)
 
 ---
 
 ## 🎯 Project Objectives
-
-The main objectives behind ReadyBuild Resume are:
 
 - Simplify the resume creation process.
 - Make professional resume templates accessible.
