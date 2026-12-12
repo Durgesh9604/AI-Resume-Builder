@@ -293,14 +293,10 @@ This project was developed collaboratively by:
 
 ### Durgesh Singh
 
-**Project Developer**
-
 - GitHub: [Durgesh9604](https://github.com/Durgesh9604)
 - LinkedIn: [Durgesh Singh](https://www.linkedin.com/in/durgeshsingh9604/)
 
 ### Athrav Singh
-
-**Project Contributor**
 
 - GitHub: [Athravsingh66](https://github.com/Athravsingh66)
 - LinkedIn: [Athrav Singh](https://www.linkedin.com/in/athrav-singh/)
